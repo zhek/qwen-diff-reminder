@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## [1.0.0] — 2026-12-20
 
 ### Added
 
@@ -11,3 +11,5 @@
 - Files referenced in a user prompt with `@path` (for example `@fact.txt`) are
   tracked automatically even when Qwen Code inlines them without a file tool
   call, so later external edits trigger the reminder.
+
+[1.0.0]: https://github.com/zhek/qwen-diff-reminder/releases/tag/v1.0.0
