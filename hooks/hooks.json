@@ -1,0 +1,50 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit",
+        "hooks": [
+          {
+            "type": "command",
+            "name": "qwen-diff-reminder-pre-tool-use",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/watcher.mjs\" --event PreToolUse"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "read_file|write_file|edit",
+        "hooks": [
+          {
+            "type": "command",
+            "name": "qwen-diff-reminder-post-tool-use",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/watcher.mjs\" --event PostToolUse"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "qwen-diff-reminder-user-prompt-submit",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/watcher.mjs\" --event UserPromptSubmit"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "qwen-diff-reminder-session-end",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/watcher.mjs\" --event SessionEnd"
+          }
+        ]
+      }
+    ]
+  }
+}
