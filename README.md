@@ -1,5 +1,8 @@
 # Qwen Diff Reminder
 
+[![npm version](https://img.shields.io/npm/v/qwen-diff-reminder)](https://www.npmjs.com/package/qwen-diff-reminder)
+[![License: MIT](https://img.shields.io/npm/l/qwen-diff-reminder)](https://github.com/zhek/qwen-diff-reminder/blob/main/LICENSE)
+
 **Claude Code-style file change reminders for Qwen Code:** detects manual edits (including external paths) and injects line-numbered diffs into context, so you never have to tell the agent to re-read modified files.
 
 ## Why use it
