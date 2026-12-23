@@ -14,8 +14,8 @@ Branch: `fix/<slug>`
 
 - [ ] A regression test reproduces the defect: it fails before the fix and passes after.
 - [ ] The test and the fix are in the same commit.
+- [ ] `node --test` passes.
 - [ ] `bun test` passes.
-- [ ] `bunx tsc --noEmit` passes.
 - [ ] If the fix is user-visible, it is under `### Fixed` in `## Unreleased` of `CHANGELOG.md`.
 - [ ] Version fields in `package.json` and the extension manifest are unchanged; only a release PR moves them.
 - [ ] `README.md` is updated in English; there is no `README.ru.md` and no `docs/` tree.
