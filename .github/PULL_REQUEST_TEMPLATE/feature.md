@@ -17,15 +17,15 @@
 
 ### Verification
 
+- [ ] `node --test` passes.
 - [ ] `bun test` passes.
-- [ ] `bunx tsc --noEmit` passes.
 - [ ] If entrypoints or the published package changed, the packed tarball is verified: `npm pack`, extract it into a temporary directory, run `qwen extensions install <extracted-dir>`, start `qwen`, and confirm the extension loads and the new behaviour works; `bun test` only loads repo sources and does not catch files missing from the package.
 
 ### Documentation and changelog
 
 - [ ] `README.md` is updated in English; there is no `README.ru.md` and no `docs/` tree.
 - [ ] The user-visible change is under `## Unreleased` in `CHANGELOG.md`, under `### Added`, `### Changed`, `### Fixed` or `### Removed`.
-- [ ] Version fields in `package.json` and the extension manifest (`qwen-extension.json` or `plugin.json`) are unchanged; only a release PR moves them.
+- [ ] Version fields in `package.json` and `qwen-extension.json` are unchanged; only a release PR moves them.
 
 ### Commits
 
